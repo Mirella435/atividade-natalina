@@ -1,0 +1,1 @@
+c:\Users\41756056811\Downloads\Exibindo image (1).png
